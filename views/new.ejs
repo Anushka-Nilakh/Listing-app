@@ -1,0 +1,54 @@
+<% layout('layouts/boilerplate') %>
+<body>
+    <div class="row">
+        <div class="col-8 offset-2">
+            <br/>
+            <h3>Create New Listing</h3>
+            <form method="POST" action="/listings">
+        <div class="mb-3">
+            <lable for="title" class="form-label">Title</lable>
+            <input type="text" name="listing[title]" placeholder="Enter catchy title" class="form-control">
+        </div>
+        
+        
+        <div class="mb-3">
+             <lable for="description" class="form-label">Description</lable>
+            <textarea name="listing[description]" placeholder="Enter description" class="form-control"></textarea>
+        </div>
+        
+        
+        <div class="mb-3">
+             <lable for="image" class="form-label">Image Link</lable>
+            <input type="text" name="listing[image]" placeholder="Enter URL/Link" class="form-control">
+        </div>
+        
+        <div class="row">
+             <div class="mb-3 col-md-4">
+             <lable for="price" class="form-label">Price</lable>
+            <input type="number" name="listing[price]" placeholder="1200" class="form-control">
+        </div>
+
+        <div class="mb-3 col-md-8">
+            <lable for="country" class="form-label">Country</lable>
+            <input type="text" name="listing[country]" placeholder="India" class="form-control">
+
+        </div>
+        </div>
+        
+        <div class="mb-3">
+             <lable for="location" class="form-label">Location</lable>
+              <input type="text" name="listing[location]" placeholder="Jaipur, Rajasthan" class="form-control">
+        </div>
+       
+        
+        
+        
+        <br/><br/>
+        <button class="btn btn-dark add-btn">Add</button>
+        <br/><br/>
+    </form>
+</body>
+
+        </div>
+    </div>
+   
